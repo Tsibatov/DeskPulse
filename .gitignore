@@ -1,0 +1,14 @@
+/.vs/
+/out/
+/build/
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+*.user
+*.log
+*.csv
+*.dmp
+*.zip
+.env*
